@@ -28,7 +28,7 @@ The integration of AWS IoT Greengrass with STM32MP157 & OPTIGA™ TPM 2.0 to pro
 
 ## Hardware Setup
 
-   The STM32MP1 board is shipped from the factory, pre-configured with the proper S3 Dip Switch settings, and the SD card pre-installed. If this is not a new board out of the box, please confirm the proper hardware setup in the [Developer_Guide_STM32MP1_SSK.docx](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#images) Section for the Hardware Setup details.  
+The STM32MP1 board is shipped from the factory, pre-configured with the proper S3 Dip Switch settings, and the SD card pre-installed. If this is not a new board out of the box, please confirm the proper hardware setup in the [Developer_Guide_STM32MP1_SSK.docx](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#images) Section for the Hardware Setup details.  
    [https://www.arrow.com/en/products/stm32mp157-ssk/arrow-development-tools](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#tables)
 
    * Connect the power supply and connect MicroUSB cable to HOST PC as shown below:  
@@ -46,7 +46,7 @@ The items mentioned below are specific to enabling AWS Cloud Services with the S
 
 2. Amazon Elastic Compute Cloud (Amazon EC2) is a web service that provides secure, resizable compute capacity in the cloud. It is designed to make web-scale cloud computing easier for developers.
 
-   The user will need to configure a unique EC2 instance, which will provide a unique URL and login credentials (tied to your AWS account for the Arrow Cloud Connect Tool).
+The user will need to configure a unique EC2 instance, which will provide a unique URL and login credentials (tied to your AWS account for the Arrow Cloud Connect Tool).
 
    The EC2 configuration instructions are outlined in the **Security Starter Kit Cloud Connect Installation & Setup Guide.docx;**  
    [https://www.arrow.com/en/products/stm32wb55-ssk/arrow-development-tools](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#tables)
@@ -115,6 +115,7 @@ The items mentioned below are specific to enabling AWS Cloud Services with the S
    2. Double-click on the Winscp icon to start the application.
 
    3. Please enter the board’s IP address (“inet addr” notated in yellow above), Username (root), and Password (root-optional) and press “Login” to connect with the Avenger96 Board.
+
    <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
 
    4. Once the user is connected to the board, the files can be transferred using the drag-and-drop feature from the left to the right pane.
@@ -138,6 +139,7 @@ Open the SSK Cloud connect tool using the newly created URL and login credential
    'root@stm32mp1-av96:~# ./SSK_AWS_Demo/Generate_Verification_Cert.sh'
 
    3. Script will ask for registration code, please copy the registration code from SSK cloud connect and paste, as shown below:
+
    <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
 
    4. Copy “/IoT Greengrass/certs/rootCA.pem” and “/IoT Greengrass/certs/verificationCert.crt” from Avenger96 board to Linux PC or use winscp for Windows Host mentioned in section [Wi-Fi Setup Avenger96 Board](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#tables)
