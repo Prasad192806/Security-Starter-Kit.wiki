@@ -29,7 +29,7 @@ The integration of AWS IoT Greengrass with STM32MP157 & OPTIGA™ TPM 2.0 to pro
 ## Hardware Setup
 
 The STM32MP1 board is shipped from the factory, pre-configured with the proper S3 Dip Switch settings, and the SD card pre-installed. If this is not a new board out of the box, please confirm the proper hardware setup in the [Developer_Guide_STM32MP1_SSK.docx](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#images) Section for the Hardware Setup details.  
-   [https://www.arrow.com/en/products/stm32mp157-ssk/arrow-development-tools](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#tables)
+[https://www.arrow.com/en/products/stm32mp157-ssk/arrow-development-tools](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#tables)
 
    * Connect the power supply and connect MicroUSB cable to HOST PC as shown below:  
    The mezzanine will be mounted on top of the Avenger96 board as shown below. When the Avenger96 board is powered-up, the Power LED on the OPTIGA™ TPM2.0 board turns on, indicating that the board is correctly connected.
@@ -77,8 +77,8 @@ The user will need to configure a unique EC2 instance, which will provide a uniq
 
 <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
 
-   3. Open the Putty application and set the parameters as shown below.  
-   **Note:** Set the COM port using the one assigned by the Device Manager in step #2.
+3. Open the Putty application and set the parameters as shown below.  
+**Note:** Set the COM port using the one assigned by the Device Manager in step #2.
 
 <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
 
@@ -120,7 +120,7 @@ The user will need to configure a unique EC2 instance, which will provide a uniq
 
    4. Once the user is connected to the board, the files can be transferred using the drag-and-drop feature from the left to the right pane.
 
-<img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+   <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
 
 ## CA Registration on SSK Cloud Connect
 
@@ -168,9 +168,10 @@ Open the SSK Cloud connect tool using the newly created URL and login credential
                       `* "...base64 data...\n"\`  
                       `"-----END CERTIFICATE-----\n"`
 
-     And upload this certificate on SSK Cloud Connect >> Certificate >> Add Certificate >> Select CA certificate (Saved CA number) >> “paste certificate here” >> press, “Register”
+And upload this certificate on SSK Cloud Connect >> Certificate >> Add Certificate >> Select CA certificate (Saved CA number) >> “paste certificate here” >> press, “Register”
 
    <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+
 
      > **Note:** Please save (newly generated see the Creation date) Device Certificate Number in the Notepad. This will be needed to attach the certificate to the group
 
@@ -196,7 +197,7 @@ Open the SSK Cloud connect tool using the newly created URL and login credential
 
 6. Please see the dialog window as shown below, and download the Avenger-setup.zip file as shown below:
 
-   <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+<img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
 
       * **Unzip within Linux**  
       `Linux_PC:~$ unzip Avenger-setup.zip`
@@ -207,6 +208,7 @@ Open the SSK Cloud connect tool using the newly created URL and login credential
 7. You will need to check the OPTIGA™ TPM 2.0 silicon soldered in your kit, using the command below. This information is required in the next step.
 
    `root@stm32mp1-av96:~# p11tool --list-token-urls`
+
    <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
 
    **Note:** Difference in the silicon part number prefix mentioned above;
