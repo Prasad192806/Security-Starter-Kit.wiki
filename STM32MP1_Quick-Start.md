@@ -207,9 +207,9 @@ Open the SSK Cloud connect tool using the newly created URL and login credential
    <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
 
       * **Unzip within Linux**  
-      `Linux_PC:~$ unzip Avenger-setup.zip`
+        `Linux_PC:~$ unzip Avenger-setup.zip`  
 
-       <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+         <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">  
 
       * **Unzip within Windows**  
       Use Winzip or another favorite tool
