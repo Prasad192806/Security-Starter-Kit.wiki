@@ -161,6 +161,7 @@ Open the SSK Cloud connect tool using the newly created URL and login credential
 
       <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
 
+
    > **Note:** Please save CA Certificate Number in the Notepad, this will be needed for the next steps
 
 3. Add OPTIGA™ TPM 2.0 Generated Device Certificate to Registered CA
