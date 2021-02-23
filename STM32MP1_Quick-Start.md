@@ -1,6 +1,6 @@
 # Quick Start of Security Starter Kit with STM32MP1 and OPTIGA™ TPM 2.0
 
-<h1 id=link1>Introduction</h1>
+# Introduction
 
 <img align="right" src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg" width="500" height="300" >
 This page will provide AWS IoT Greengrass Demo running on the Avenger96 using the Infineon OPTIGA™ TPM 2.0 (Infineon SLB9670 or SLM9670). This demo showcases the security features and functionality of provisioning, authentication, and secure communication between the STM32MP157 and the Cloud via WiFi with AWS IoT Greengrass.
@@ -69,7 +69,7 @@ The user will need to configure a unique EC2 instance, which will provide a uniq
 
 5. Username for the board is “root” without any password (if asked for)
 
-   <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+   ![](https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg)
 
 
 ### Software Setup on Windows Host PC (For Windows Users)
@@ -78,12 +78,12 @@ The user will need to configure a unique EC2 instance, which will provide a uniq
 
 2. Open the Host PC Device Manager and make note of the COM port assigned for the USB connection, as shown below
 
-   <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+   ![](https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg)
 
 3. Open the Putty application and set the parameters as shown below.  
    **Note:** Set the COM port using the one assigned by the Device Manager in step #2.
 
-   <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+   ![](https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg)
 
 ## Wi-Fi Setup Avenger96 Board
 
@@ -94,12 +94,12 @@ The user will need to configure a unique EC2 instance, which will provide a uniq
 
    **Note:** Enter Wi-Fi SSID and Password in the minicom or Putty (Windows Host) console.
 
-   <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+   ![](https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg)
 
 2. Verify the IP address using the below command to ensure that the Host PC and Avenger96 board are in the same network. This is needed in the next steps for copying the data.  
    `**root@stm32mp1-av96:~#** ifconfig wlan0`
 
-   <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+   ![](https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg)
 
 ### File Sharing Setup between Host PC and Avenger96 Board
 
@@ -119,11 +119,11 @@ The user will need to configure a unique EC2 instance, which will provide a uniq
 
    3. Please enter the board’s IP address (“inet addr” notated in yellow above), Username (root), and Password (root-optional) and press “Login” to connect with the Avenger96 Board.
 
-      <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+      ![](https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg)
 
    4. Once the user is connected to the board, the files can be transferred using the drag-and-drop feature from the left to the right pane.
 
-      <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+      ![](https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg)
 
 ## CA Registration on SSK Cloud Connect
 
@@ -131,20 +131,20 @@ Open the SSK Cloud connect tool using the newly created URL and login credential
 
 1. Login to the SSK Cloud Connect Provided with your AWS Active Credentials.
 
-   <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+   ![](https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg)
 
 2. Register Intermediate ROOTCA with AWS Account
 
    1. User will need AWS Account registration code. To do so, collect from the SSK Cloud Connect >> Option >> Settings >> Registration code.
 
-      <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+      ![](https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg)
 
    2. Run the Generate_Verification_Cert.sh script.  
    'root@stm32mp1-av96:~# ./SSK_AWS_Demo/Generate_Verification_Cert.sh'
 
    3. Script will ask for registration code, please copy the registration code from SSK cloud connect and paste, as shown below:
 
-      <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+      ![](https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg)
 
    4. Copy “/IoT Greengrass/certs/rootCA.pem” and “/IoT Greengrass/certs/verificationCert.crt” from Avenger96 board to Linux PC or use winscp for Windows Host mentioned in section [Wi-Fi Setup Avenger96 Board](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#tables)
 
@@ -159,7 +159,7 @@ Open the SSK Cloud connect tool using the newly created URL and login credential
 
       **Note:** This step may produce an “error” but will continue to function properly if the board CA certificate was previously uploaded and registered.
 
-      <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+      ![](https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg)
 
 
    > **Note:** Please save CA Certificate Number in the Notepad, this will be needed for the next steps
@@ -175,7 +175,7 @@ Open the SSK Cloud connect tool using the newly created URL and login credential
 
    And upload this certificate on SSK Cloud Connect >> Certificate >> Add Certificate >> Select CA certificate (Saved CA number) >> “paste certificate here” >> press, “Register”
 
-    <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+    ![](https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg)
 
 
      > **Note:** Please save (newly generated see the Creation date) Device Certificate Number in the Notepad. This will be needed to attach the certificate to the group
@@ -188,28 +188,28 @@ Open the SSK Cloud connect tool using the newly created URL and login credential
 
    `root@stm32mp1-av96:~# ifconfig wlan0 | grep -i HWaddr`
 
-    <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+    ![](https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg)
 
 2. Open the STM32MP1-SSK demo page. Go to SSK Cloud Connect >> Demo >> STM32MP1-SSK
 
 3. Press on the “Setup” button.
 
-   <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+   ![](https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg)
 
 4. Enter the MAC address and select Device Certificate (Saved certificate as defined in Section [CA Registration on SSK Cloud Connect](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#tables)).
 
 5. Press Click “Setup” button
 
-   <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+   ![](https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg)
 
 6. Please see the dialog window as shown below, and download the Avenger-setup.zip file as shown below:
 
-   <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+   ![](https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg)
 
       * **Unzip within Linux**  
         `Linux_PC:~$ unzip Avenger-setup.zip`  
 
-         <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">  
+         ![](https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg)  
 
       * **Unzip within Windows**  
       Use Winzip or another favorite tool
@@ -218,7 +218,7 @@ Open the SSK Cloud connect tool using the newly created URL and login credential
 
    `root@stm32mp1-av96:~# p11tool --list-token-urls`
 
-    <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+    ![](https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg)
 
    **Note:** Difference in the silicon part number prefix mentioned above;
 
@@ -263,13 +263,13 @@ _/IoT Greengrass/config/config.json _
 
 2. Go to SSK Cloud Connect >> Group >> Gateway_Avenger96 >> Deployments, choose Deploy Option Provided
 
-   <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+   ![](https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg)
 
 3. After the successful deployment of AWS IoT Greengrass, the user will get an updated status of the deployment process as shown below.
 
    **Note:** You may need to refresh your page to see the changes.
 
-   <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+   ![](https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg)
 
    Setup completed on SSK Cloud Connect for AWS Traffic Light Demo
 
@@ -288,7 +288,7 @@ In this demo, one can observe how one AWS IoT Greengrass connected device **[GG_
 
   **Note:** When prompted for (y/n), type “y”
 
-  <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+  ![](https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg)
 
 ### Demo Result
 
@@ -302,11 +302,11 @@ In this demo, one can observe how one AWS IoT Greengrass connected device **[GG_
 
 * Background Logs – Displays the secure boot, UBoot, Kernel, and OPTIGA™ TPM 2.0 messages on the dashboard and continuously scrolled.
 
-  <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+  ![](https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg)
 
 * On Avenger96 board, the User can see the Traffic light indication logs, as shown below:
 
-  <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+  ![](https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg)
 
    * If a user wants to reset the Setup  
     Please follow **SSK Cloud Connect >> Demo >> STM32MP1-SSK >> Press “Reset” button**
@@ -315,7 +315,7 @@ In this demo, one can observe how one AWS IoT Greengrass connected device **[GG_
 
    `root@stm32mp1-av96:~# reboot -f`
 
-   <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+   ![](https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg)
 
 ### Demo Inference
 
@@ -334,6 +334,6 @@ Security Stater kit with STM32MP1 and OPTIGA™ TPM 2.0 Demo provides an example
 * Security Starter Kit Cloud Connect Installation & Setup Guide.docx
 * Security Starter Kit Cloud Connect Users Guide.docx
 
-### [Return to Top](https://github.com/Prasad192806/Security-Starter-Kit/wiki/STM32MP1_Quick-Start#link1)
+### [Return to Top](https://github.com/Prasad192806/Security-Starter-Kit/wiki/STM32MP1_Quick-Start)
 
 ### [Return to the Parent page](https://github.com/Prasad192806/Security-Starter-Kit/wiki/STM32MP1_Quick-Start)
