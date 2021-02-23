@@ -22,7 +22,7 @@ Below is the list of hardware and software needed to enable demonstration of the
 
 The integration of AWS IoT Greengrass with STM32MP157 & OPTIGA™ TPM 2.0 to provide a secure, hardware-based gateway/edge computing device. This integration ensures the use of a private key to establish device identity, which is securely stored in tamper-proof hardware devices, which prevents the device from being compromised, impersonated, and other malicious activities.
 
-<img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+<p align="center"><img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg" ></p>
 
 # Installation Steps
 
@@ -34,7 +34,7 @@ The STM32MP1 board is shipped from the factory, pre-configured with the proper S
    * Connect the power supply and connect MicroUSB cable to HOST PC as shown below:  
    The mezzanine will be mounted on top of the Avenger96 board as shown below. When the Avenger96 board is powered-up, the Power LED on the OPTIGA™ TPM2.0 board turns on, indicating that the board is correctly connected.
 
-<img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+<p align="center"><img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg" ></p>
 
 ## Software Setup
 
@@ -69,18 +69,21 @@ The user will need to configure a unique EC2 instance, which will provide a uniq
 
 5. Username for the board is “root” without any password (if asked for)
 
+   <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+
+
 ### Software Setup on Windows Host PC (For Windows Users)
 
 1. Install console application Putty on Windows Host PC
 
 2. Open the Host PC Device Manager and make note of the COM port assigned for the USB connection, as shown below
 
-<img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+   <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
 
 3. Open the Putty application and set the parameters as shown below.  
-**Note:** Set the COM port using the one assigned by the Device Manager in step #2.
+   **Note:** Set the COM port using the one assigned by the Device Manager in step #2.
 
-<img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+   <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
 
 ## Wi-Fi Setup Avenger96 Board
 
@@ -91,12 +94,12 @@ The user will need to configure a unique EC2 instance, which will provide a uniq
 
    **Note:** Enter Wi-Fi SSID and Password in the minicom or Putty (Windows Host) console.
 
-<img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+   <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
 
 2. Verify the IP address using the below command to ensure that the Host PC and Avenger96 board are in the same network. This is needed in the next steps for copying the data.  
    `**root@stm32mp1-av96:~#** ifconfig wlan0`
 
-<img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+   <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
 
 ### File Sharing Setup between Host PC and Avenger96 Board
 
@@ -110,37 +113,38 @@ The user will need to configure a unique EC2 instance, which will provide a uniq
 2. **For Windows Host PC**
 
    1. File sharing between Windows Host PC and AI_ML board can be performed using the Winscp tool.  
-   **Note:** The Winscp tool can be downloaded from the link: https://winscp.net/eng/download.php1
+      **Note:** The Winscp tool can be downloaded from the link: https://winscp.net/eng/download.php1
 
    2. Double-click on the Winscp icon to start the application.
 
    3. Please enter the board’s IP address (“inet addr” notated in yellow above), Username (root), and Password (root-optional) and press “Login” to connect with the Avenger96 Board.
 
-   <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+      <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
 
    4. Once the user is connected to the board, the files can be transferred using the drag-and-drop feature from the left to the right pane.
 
-   <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+      <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
 
 ## CA Registration on SSK Cloud Connect
 
 Open the SSK Cloud connect tool using the newly created URL and login credentials for the SSK Cloud Connect EC2 instance, as outlined in section [AWS Account creation and Arrow Cloud Connect tool configuration](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#tables);
 
-1. log in to the SSK Cloud Connect Provided with your AWS Active Credentials.
+1. Login to the SSK Cloud Connect Provided with your AWS Active Credentials.
 
-<img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+   <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
 
 2. Register Intermediate ROOTCA with AWS Account
 
    1. User will need AWS Account registration code. To do so, collect from the SSK Cloud Connect >> Option >> Settings >> Registration code.
-   <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+
+      <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
 
    2. Run the Generate_Verification_Cert.sh script.  
    'root@stm32mp1-av96:~# ./SSK_AWS_Demo/Generate_Verification_Cert.sh'
 
    3. Script will ask for registration code, please copy the registration code from SSK cloud connect and paste, as shown below:
 
-   <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+      <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
 
    4. Copy “/IoT Greengrass/certs/rootCA.pem” and “/IoT Greengrass/certs/verificationCert.crt” from Avenger96 board to Linux PC or use winscp for Windows Host mentioned in section [Wi-Fi Setup Avenger96 Board](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#tables)
 
@@ -155,7 +159,7 @@ Open the SSK Cloud connect tool using the newly created URL and login credential
 
       **Note:** This step may produce an “error” but will continue to function properly if the board CA certificate was previously uploaded and registered.
 
-   <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+      <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
 
    > **Note:** Please save CA Certificate Number in the Notepad, this will be needed for the next steps
 
@@ -168,9 +172,9 @@ Open the SSK Cloud connect tool using the newly created URL and login credential
                       `* "...base64 data...\n"\`  
                       `"-----END CERTIFICATE-----\n"`
 
-And upload this certificate on SSK Cloud Connect >> Certificate >> Add Certificate >> Select CA certificate (Saved CA number) >> “paste certificate here” >> press, “Register”
+   And upload this certificate on SSK Cloud Connect >> Certificate >> Add Certificate >> Select CA certificate (Saved CA number) >> “paste certificate here” >> press, “Register”
 
-   <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+    <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
 
 
      > **Note:** Please save (newly generated see the Creation date) Device Certificate Number in the Notepad. This will be needed to attach the certificate to the group
@@ -183,24 +187,28 @@ And upload this certificate on SSK Cloud Connect >> Certificate >> Add Certifica
 
    `root@stm32mp1-av96:~# ifconfig wlan0 | grep -i HWaddr`
 
+    <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+
 2. Open the STM32MP1-SSK demo page. Go to SSK Cloud Connect >> Demo >> STM32MP1-SSK
 
 3. Press on the “Setup” button.
 
-<img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+   <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
 
 4. Enter the MAC address and select Device Certificate (Saved certificate as defined in Section [CA Registration on SSK Cloud Connect](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#tables)).
 
 5. Press Click “Setup” button
 
-<img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+   <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
 
 6. Please see the dialog window as shown below, and download the Avenger-setup.zip file as shown below:
 
-<img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+   <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
 
       * **Unzip within Linux**  
       `Linux_PC:~$ unzip Avenger-setup.zip`
+
+       <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
 
       * **Unzip within Windows**  
       Use Winzip or another favorite tool
@@ -209,7 +217,7 @@ And upload this certificate on SSK Cloud Connect >> Certificate >> Add Certifica
 
    `root@stm32mp1-av96:~# p11tool --list-token-urls`
 
-   <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+    <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
 
    **Note:** Difference in the silicon part number prefix mentioned above;
 
