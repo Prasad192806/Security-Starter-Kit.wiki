@@ -56,7 +56,7 @@ The user will need to configure a unique EC2 instance, which will provide a uniq
 1. Install console application **Minicom** on Linux PC
 
 2. On Linux PC, open Minicom in the Linux PC. (For debugging purpose)  
-   `**Linux_PC:~$** sudo minicom -s`
+   `<pre><b>Linux_PC:~$</b> sudo minicom -s</pre>`
 
 3. Set baud rate and other settings as per below  
    a. Baud rate 115200  
@@ -262,7 +262,7 @@ _/IoT Greengrass/config/config.json _
 
 2. Go to SSK Cloud Connect >> Group >> Gateway_Avenger96 >> Deployments, choose Deploy Option Provided
 
-<img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+   <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
 
 3. After the successful deployment of AWS IoT Greengrass, the user will get an updated status of the deployment process as shown below.
 
@@ -278,16 +278,16 @@ This demo shows how an AWS IoT Greengrass enabled device can interact with an Io
 
 In this demo, one can observe how one AWS IoT Greengrass connected device **[GG_Switch]** can modify the state of another AWS IoT Greengrass connected device **[GG_TrafficLight**] and how these states can be synced to the **AWS Cloud:**
 
-<img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+<p align="center"><img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg"></p>
 
 * Run the Demo script on the Avenger96 Board,
 
-      root@stm32mp1-av96:~# cd SSK_AWS_Demo
-      root@stm32mp1-av96:~# ./Gateway_Demo_avg.sh Demo.config
+    <pre><b>root@stm32mp1-av96:~#</b> cd SSK_AWS_Demo
+  <b>root@stm32mp1-av96:~# .</b>/Gateway_Demo_avg.sh Demo.config</pre>
 
   **Note:** When prompted for (y/n), type “y”
 
-<img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+  <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
 
 ### Demo Result
 
@@ -301,11 +301,11 @@ In this demo, one can observe how one AWS IoT Greengrass connected device **[GG_
 
 * Background Logs – Displays the secure boot, UBoot, Kernel, and OPTIGA™ TPM 2.0 messages on the dashboard and continuously scrolled.
 
-<img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+  <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
 
 * On Avenger96 board, the User can see the Traffic light indication logs, as shown below:
 
-<img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+  <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
 
    * If a user wants to reset the Setup  
     Please follow **SSK Cloud Connect >> Demo >> STM32MP1-SSK >> Press “Reset” button**
@@ -314,7 +314,7 @@ In this demo, one can observe how one AWS IoT Greengrass connected device **[GG_
 
    `root@stm32mp1-av96:~# reboot -f`
 
-<img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
+   <img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg">
 
 ### Demo Inference
 
